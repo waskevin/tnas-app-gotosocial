@@ -2,5 +2,16 @@ services:
   gotosocial:
     image: superseriousbusiness/gotosocial:snapshot
     restart: unless-stopped
+    ports:
+      - "10040:8080"
     environment:
       TZ: Asia/Shanghai
+      GTS_HOST: ${GTS_HOST:-localhost}
+      GTS_PROTOCOL: http
+      GTS_PORT: "8080"
+      GTS_DB_TYPE: sqlite
+      GTS_DB_ADDRESS: /gotosocial/storage/sqlite.db
+      GTS_STORAGE_LOCAL_BASE_PATH: /gotosocial/storage
+      GTS_LETSENCRYPT_ENABLED: "false"
+    volumes:
+      - ./data:/gotosocial/storage
