@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "GoToSocial is a self-hosted ActivityPub social server using SQLite storage and a web interface, with persistent media and database data.",
-  "submission_status": "submitted_pending_review"
+  "description": "GoToSocial is a self-hosted ActivityPub social server using SQLite storage and a web interface, with persistent media and database data."
 }
